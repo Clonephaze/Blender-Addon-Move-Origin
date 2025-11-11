@@ -9,5 +9,5 @@ website = "https://github.com/Clonephaze/Blender-Addon-Move-Origin"
 tags = ["System"]
 blender_version_min = "4.2.0"
 license = [
-    "GPL-3.0-or-later"
+    "SPDX:GPL-3.0-or-later",
 ]
