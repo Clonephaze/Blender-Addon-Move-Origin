@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "MoveOrigin"
+name = "Move Origin"
+tagline = "Set a hotkey to quickly move the origin of selected objects"
+version = "1.0.0"
+maintainer = "Clonephaze"
+type = "add-on"
+website = "https://github.com/Clonephaze/Blender-Addon-Move-Origin"
+tags = ["System"]
+blender_version_min = "4.2.0"
+license = [
+    "GPL-3.0-or-later"
+]
